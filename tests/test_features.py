@@ -4,7 +4,6 @@ from src.mlops_projet import features
 from src.mlops_projet.data.load import load_bank_data
 from src.mlops_projet.features.build import build_features, build_target
 from tests.test_schema import df
-from tests.test_schema import df
 
 def test_pas_de_fuite():
     features = build_features(load_bank_data())
@@ -16,6 +15,10 @@ def test_nouvelles_features():
     assert set(features["deja_contacte"]) == {0, 1}
     assert set(features["solde_negatif"]) == {0, 1}
     assert set(features["tranche_age"]) == {"18-29", "30-45", "46-60", "61+"}
+
+def test_pret():
+    features = build_features(load_bank_data())
+    assert set(features["deja_un_pret"]) == {0, 1}
 
 def test_cible():
     cible = build_target(load_bank_data())

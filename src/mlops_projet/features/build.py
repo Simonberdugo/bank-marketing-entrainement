@@ -4,7 +4,7 @@ Usage : uv run python -m mlops_projet.features.build
 
 from pathlib import Path
 import pandas as pd
-from mlops_projet.data.load import DATA_PATH, load_bank_data
+from src.mlops_projet.data.load import DATA_PATH, load_bank_data
 
 FEATURES_PATH = Path(DATA_PATH).parent / "features.parquet"
 
@@ -20,6 +20,7 @@ def build_features(df):
         bins=[17, 29, 45, 60, 100],
         labels=["18-29", "30-45", "46-60", "61+"],
     ).astype(str)
+    features["deja_un_pret"] = (df["loan"] == "yes" ).astype(int)
     return features
 
 
