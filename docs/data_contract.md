@@ -8,6 +8,7 @@
 
 ## Règles principales
 - age entre 18 et 100 ; y vaut `yes` ou `no`
+- on ne peut contacter le client uniquement par telephone, impossible de rentrer "mail"
 - catégories dans la liste connue (`unknown` autorisé)
 - balance sans limite (un solde peut être négatif)
 - Détail complet : `src/mlops_projet/data/schema.py`
