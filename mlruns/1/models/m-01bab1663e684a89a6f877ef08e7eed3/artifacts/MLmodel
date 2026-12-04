@@ -1,0 +1,26 @@
+artifact_path: /Users/simonberdugo/Documents/cours Devops/bank-marketing-entrainement/mlruns/1/models/m-01bab1663e684a89a6f877ef08e7eed3/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.ensemble._hist_gradient_boosting.predictor.TreePredictor
+    - sklearn.model_selection._split.StratifiedKFold
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-01bab1663e684a89a6f877ef08e7eed3
+model_size_bytes: 44085146
+model_uuid: m-01bab1663e684a89a6f877ef08e7eed3
+prompts: null
+run_id: 01a8584fc05442a0a6e735ce09fe7ab9
+utc_time_created: '2026-12-04 19:52:15.559621'
