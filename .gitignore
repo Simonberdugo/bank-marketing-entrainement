@@ -6,3 +6,7 @@ __pycache__/
 
 mlflow.db*
 mlruns/
+
+mlflow.db*
+mlruns/
+mlartifacts/
